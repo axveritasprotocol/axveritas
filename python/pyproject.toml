@@ -1,0 +1,36 @@
+[build-system]
+requires = ["hatchling>=1.21"]
+build-backend = "hatchling.build"
+
+[project]
+name = "axveritas"
+version = "0.1.0"
+description = "Know if a website will block your AI agent before it fetches, and get clean pages ~90% smaller. Python client, one-line retrofit, LangChain and CrewAI tools."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Axveritas", email = "support@axveritas.com" }]
+keywords = ["ai-agents", "llm", "web-scraping", "langchain", "crewai", "mcp", "x402", "preflight", "rag"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = ["httpx>=0.24"]
+
+[project.optional-dependencies]
+langchain = ["langchain-core>=0.2"]
+crewai = ["crewai>=0.80"]
+
+[project.urls]
+Homepage = "https://axveritas.com"
+Documentation = "https://axveritas.com/docs"
+Source = "https://github.com/axveritasprotocol/axveritas"
+Issues = "https://github.com/axveritasprotocol/axveritas/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/axveritas"]
