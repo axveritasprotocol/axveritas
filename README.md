@@ -14,6 +14,26 @@ Use it as a **REST API**, a remote **MCP server** (Claude, Cursor and other MCP 
 
 ---
 
+## Python package (fastest)
+
+```bash
+pip install axveritas
+```
+
+```python
+import axveritas
+
+axveritas.get_trial_key("you@company.com")    # free: 100 checks + 10 clean pages, no card
+axveritas.check("https://example.com")         # PASSABLE or DEAD_END, with the reason
+axveritas.scrape("https://example.com").text   # clean page text, ~90% smaller than raw HTML
+```
+
+**Already have agents running? Retrofit them in one line:** `axveritas.protect()` checks every GET your agent makes with `requests` or `httpx` and skips dead ends before anything downloads. It caches per site and never breaks your agent if Axveritas can't answer.
+
+**LangChain:** `pip install "axveritas[langchain]"`, then `AxveritasLoader(urls)` as a drop-in for `WebBaseLoader`, or `axveritas.langchain.get_tools()`. **CrewAI:** `pip install "axveritas[crewai]"`, then `axveritas.crewai.get_tools()`.
+
+Full package docs: [python/README.md](python/README.md) · PyPI: https://pypi.org/project/axveritas/
+
 ## Quick Start (2 minutes, free)
 
 **1. Get a free trial key** (100 pre-flight checks + 10 scrapes, no card) at **https://axveritas.com**, or:
