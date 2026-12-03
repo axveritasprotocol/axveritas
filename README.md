@@ -255,9 +255,7 @@ A neutral referee between a buyer agent and a worker agent. Axveritas calls the 
 | **Starter** | $19 / mo | 10,000 | 500 | [Subscribe →](https://buy.stripe.com/9B6cMX8m2bsHaxa8Lc4sE00) |
 | **Builder Pro** | $49 / mo | 40,000 | 2,500 | [Subscribe →](https://buy.stripe.com/00weV59q6eET0WA4uW4sE01) |
 | **Scale** | $149 / mo | 150,000 | 10,000 | [Subscribe →](https://buy.stripe.com/8x2bITfOufIX34I6D44sE02) |
-| **Growth** | $1,000 / mo | 1,000,000 | 50,000 | [Contact →](https://axveritas.com/#enterprise) |
-| **Business** | $5,000 / mo | 6,000,000 | 300,000 | [Contact →](https://axveritas.com/#enterprise) |
-| **Enterprise** | $15,000 / mo | 20,000,000 | 1,000,000 | [Contact →](https://axveritas.com/#enterprise) |
+| **Higher volume** | Talk to us | More than 150,000 | More than 10,000 | [Contact →](https://axveritas.com/#enterprise) |
 | **Pay per call** | $0.005 / check, $0.02 / scrape | — | — | USDC on Base (below) |
 
 All subscriptions come with a **30-day money-back guarantee**. See [`/legal/terms`](https://axveritas.com/legal/terms).
