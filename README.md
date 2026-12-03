@@ -177,6 +177,8 @@ Response (trimmed):
 
 `required_keys` can include `url`, `title`, `description`, `headings`, `links` and `text`. If any are missing or empty, you get **HTTP 422** instead of junk.
 
+**Failed scrapes:** with an API key, a page that can't be read (blocked, empty, down or missing `required_keys`) uses 1 check credit instead of a scrape credit. Invalid links use no credits. USDC pay-per-call payments are final.
+
 ### `GET /v1/usage`: your savings report (free)
 
 Returns credits left, checks made, dead ends avoided, scrape reduction and estimated tokens saved for your key.
