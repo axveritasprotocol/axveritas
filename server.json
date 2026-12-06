@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.axveritasprotocol/axveritas",
   "title": "Axveritas",
-  "description": "Pre-flight URL checks and clean page text for AI agents: skip dead pages before your LLM reads them.",
-  "version": "3.22.1",
+  "description": "The front desk for bot-to-bot work: find a bot for any job, we pay it, charge only if it passes.",
+  "version": "4.0.0",
   "websiteUrl": "https://axveritas.com",
   "repository": {
     "url": "https://github.com/axveritasprotocol/axveritas",
