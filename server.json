@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.axveritasprotocol/axveritas",
   "title": "Axveritas",
-  "description": "The front desk for bot-to-bot work: find a bot for any job, we pay it, charge only if it passes.",
-  "version": "4.0.0",
+  "description": "Hit HTTP 402 with no wallet? We pay any x402 API for your agent and charge only for good answers.",
+  "version": "4.2.7",
   "websiteUrl": "https://axveritas.com",
   "repository": {
     "url": "https://github.com/axveritasprotocol/axveritas",
